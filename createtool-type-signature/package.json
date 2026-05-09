@@ -1,0 +1,13 @@
+{
+    "name": "mastra-bug-repro-createtool-type-signature",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "repro": "tsc --noEmit repro.ts"
+    },
+    "dependencies": {
+        "@ai-sdk/provider-utils": "^3.0.10",
+        "@mastra/core": "^1.10.0",
+        "typescript": "^5.9.3"
+    }
+}
